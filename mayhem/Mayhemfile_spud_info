@@ -1,0 +1,10 @@
+project: savantenvs/SPUD
+target: spud-info
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/spud-info/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_spud_info
+    libfuzzer: true
+    timeout: 5
+    dictionary: /mayhem/mayhem/spud-info/spud-info.dict

@@ -1,0 +1,41 @@
+archive: read=1466/1466 error=0
+info: version=4 title='Chapter 2: The Mill' timestamp=2024-03-09T17:45:12.250Z screenshot=18/8fb7bb10
+custominfo: Difficulty@0 PlayTime@4 data=8/cfc9d43c
+global: level='MillMap'
+  meta: userversion=0 classes=2 props=4 classdefs=2
+    classname[0]=BP_GameInstance_C
+    classname[1]=BP_Quest_C
+    propname[0]=Health
+    propname[1]=Inventory
+    propname[2]=Open
+    propname[3]=State
+    classdef BP_GameInstance_C: (0,-1,0x8) (1,-1,0x101f)
+    classdef BP_Quest_C: (2,3,0x0)
+  object GameInstance class=0 core=0/00000000 props=12/4c6aa9a0 custom=4/002ec653 offsets=0,4,8,
+levels: 2
+level 'MillMap' loaded=1
+  meta: userversion=0 classes=2 props=4 classdefs=2
+    classname[0]=BP_Door_C
+    classname[1]=BP_Chest_C
+    propname[0]=Health
+    propname[1]=Inventory
+    propname[2]=Open
+    propname[3]=State
+    classdef BP_Door_C: (0,-1,0x8) (1,-1,0x101f)
+    classdef BP_Chest_C: (2,3,0x0)
+  actor Door_12 class=0 core=15/968afeca props=12/d7755c3a custom=0/00000000 offsets=0,4,8,
+  spawned 01234567-89AB-CDEF-0BAD-F00DDEADBEEF class=1 core=12/43630c32 props=12/95c276ae custom=14/f7260f44 offsets=0,4,8,
+  destroyed Barrel_3
+level 'Cellar' loaded=1
+  meta: userversion=0 classes=2 props=4 classdefs=2
+    classname[0]=BP_Door_C
+    classname[1]=BP_Chest_C
+    propname[0]=Health
+    propname[1]=Inventory
+    propname[2]=Open
+    propname[3]=State
+    classdef BP_Door_C: (0,-1,0x8) (1,-1,0x101f)
+    classdef BP_Chest_C: (2,3,0x0)
+  actor Door_12 class=0 core=15/968afeca props=12/d7755c3a custom=0/00000000 offsets=0,4,8,
+  spawned 01234567-89AB-CDEF-0BAD-F00DDEADBEEF class=1 core=12/43630c32 props=12/95c276ae custom=14/f7260f44 offsets=0,4,8,
+  destroyed Barrel_3
